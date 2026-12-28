@@ -1,6 +1,7 @@
 package com.muaz.accountfinder
 
 import android.app.Activity
+import android.app.AlertDialog
 import android.os.Bundle
 import android.graphics.*
 import android.graphics.drawable.GradientDrawable
